@@ -1,0 +1,60 @@
+body{
+    background-color: skyblue;
+    text-align: center;
+}
+
+
+header{
+ background-color: rgb(35, 129, 167);
+ display: flex;
+ align-items: center;
+ padding: 15px 20px;
+ flex-wrap: wrap;
+
+}
+
+.hero{
+ background-color: skyblue;
+ text-align: center;
+ font-size: large;
+
+ 
+
+}
+.grid-container{
+ display: grid;
+ background-color: skyblue;
+ text-align: center;
+ grid-template-columns: repeat(2, 1fr);
+ grid-template-rows:repeat(2, 1fr) ;
+ border-radius: 21px;
+ gap: 21px;
+ 
+ 
+}
+.grid-item{
+    display: grid;
+    border: solid;
+    background-color: rgb(181, 218, 230);
+
+}
+
+form{
+    display: inline-block;
+ background-color: white;
+ text-align:left;
+
+}
+h2{
+    text-align: center;
+}
+
+footer{
+ background-color: white;
+}
+@media (max-width: 600px){
+  main {grid-template-columns: 1fr;}
+
+
+}
+    
